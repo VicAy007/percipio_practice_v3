@@ -11,6 +11,7 @@ class MyStore extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       onGenerateRoute: RouteGenerator.generateRoute,
       title: 'Insta Store',
       theme: ThemeData(

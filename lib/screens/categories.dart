@@ -1,13 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
-class MyCategoriesPage extends StatelessWidget {
+class CategoriesPage extends StatelessWidget {
   final dynamic args;
 
-  const MyCategoriesPage({super.key, required this.args});
+  const CategoriesPage({super.key, required this.args});
 
   @override
   Widget build(BuildContext context) {
-    
     return Scaffold(
       backgroundColor: Colors.blue[100],
       appBar: AppBar(
