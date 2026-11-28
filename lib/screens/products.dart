@@ -16,7 +16,7 @@ List<Product> _snacksAndBeverages = [
 
 List<Product> _freshFruitsAndVegetables = [
   Product(image: 'images/apples.jpg', title: 'Apples'),
-  Product(image: 'images/banana.jpg', title: 'Bananas'),
+  Product(image: 'images/bananas.jpg', title: 'Bananas'),
   Product(image: 'images/beans.jpg', title: 'Beans'),
   Product(image: 'images/carrots.jpg', title: 'Carrots'),
 ];
@@ -26,9 +26,16 @@ Map<String, List<Product>> productsMap = {
   'fruits_vegetables': _freshFruitsAndVegetables,
 };
 
-class Products extends StatelessWidget {
+class ProductsPage extends StatelessWidget {
   final dynamic args;
-  const Products({super.key, required this.args});
+  final dynamic cart;
+  final dynamic cartItemChanged;
+  const ProductsPage({
+    super.key,
+    required this.args,
+    required this.cart,
+    required this.cartItemChanged,
+  });
 
   @override
   Widget build(BuildContext context) {
