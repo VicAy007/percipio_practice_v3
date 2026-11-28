@@ -1,4 +1,4 @@
- import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:percipio_practice_3/screens/addresses.dart';
 import 'package:percipio_practice_3/screens/categories.dart';
 import 'package:percipio_practice_3/screens/home.dart';
@@ -6,15 +6,15 @@ import 'package:percipio_practice_3/screens/orders.dart';
 import 'package:percipio_practice_3/screens/reviews.dart';
 
 class RouteGenerator {
-  final List<String> _cart = [];
+  //final List<String> _cart = [];
   static Route<dynamic> generateRoute(RouteSettings settings) {
-    final args = settings.arguments;
+    //final args = settings.arguments;
     switch (settings.name) {
       case '/':
       case '/home':
         return MaterialPageRoute(builder: (_) => const HomePage());
       case '/categories':
-        return MaterialPageRoute(builder: (_) => CategoriesPage(args: args));
+        return MaterialPageRoute(builder: (_) => CategoriesPage());
       /* case '/products':
         return MaterialPageRoute(
           builder: (_) => ProductsPage(
@@ -54,4 +54,3 @@ class RouteGenerator {
     );
   }
 }
- 
