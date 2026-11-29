@@ -50,7 +50,7 @@ class _ProductsPageState extends State<ProductsPage> {
                       padding: const EdgeInsets.only(left: 2.0),
                       child: CircleAvatar(
                         radius: 8.0,
-                        backgroundColor: Colors.red,
+                        backgroundColor: const Color.fromARGB(255, 250, 23, 7),
                         foregroundColor: Colors.white,
                         child: Text(
                           _cartCopy.length.toString(),

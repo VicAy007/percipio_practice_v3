@@ -58,7 +58,7 @@ class _ProductItemState extends State<ProductItem> {
                     fit: BoxFit.cover,
                   ),
                   Padding(
-                    padding: const EdgeInsets.all(8.0),
+                    padding: const EdgeInsets.all(1.0),
                     child: Text(widget.product.title),
                   ),
                 ],

@@ -1,5 +1,3 @@
-
-
 class Category {
   final String image;
   final String title;
@@ -8,10 +6,14 @@ class Category {
 }
 
 List<Category> categoriesMap = [
-  Category(image: 'images/cookies.jpeg', title: 'Cookies'),
-  Category(image: 'images/iced_tea.jpg', title: 'Iced Tea'),
-  Category(image: 'images/lemonade.jpg', title: 'Lemonade'),
-  Category(image: 'images/orange_juice.jpg', title: 'Orange Juice'),
+  Category(image: 'images/fruits.jpg', title: 'Fruits'),
+  Category(image: 'images/veggies.jpg', title: 'Vegetables'),
+  Category(image: 'images/snacks.jpg', title: 'Snacks'),
+  Category(image: 'images/beverages.jpg', title: 'Beverages'),
+  Category(image: 'images/fashion.jpg', title: 'Fashion'),
+  Category(image: 'images/gadgets.jpg', title: 'Gadgets'),
+  Category(image: 'images/shoes.jpg', title: 'Footwear'),
+  Category(image: 'images/cosmetics.jpeg', title: 'Cosmetics'),
 ];
 
 class Product {
@@ -22,16 +24,19 @@ class Product {
 }
 
 List<Product> _fruits = [
-  Product(imageName: 'images/cookies.jpeg', title: 'Cookies'),
-  Product(imageName: 'images/iced_tea.jpg', title: 'Iced Tea'),
-  Product(imageName: 'images/lemonade.jpg', title: 'Lemonade'),
-  Product(imageName: 'images/orange_juice.jpg', title: 'Orange Juice'),
+  Product(imageName: 'images/apples.jpg', title: 'Apples'),
+  Product(imageName: 'images/bananas.jpg', title: 'Bananas'),
+  Product(imageName: 'images/mangoes.jpg', title: 'Mangoes'),
+  Product(imageName: 'images/guava.jpg', title: 'Guava'),
+  Product(imageName: 'images/pears.jpg', title: 'Pears'),
+  Product(imageName: 'images/grapes.jpg', title: 'Grapes'),
 ];
 
 List<Product> _vegetables = [
   Product(imageName: 'images/apples.jpg', title: 'Apples'),
   Product(imageName: 'images/banana.jpg', title: 'Bananas'),
   Product(imageName: 'images/beans.jpg', title: 'Beans'),
+  Product(imageName: 'images/carrots.jpg', title: 'Carrots'),
   Product(imageName: 'images/carrots.jpg', title: 'Carrots'),
 ];
 
