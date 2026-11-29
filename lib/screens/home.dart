@@ -19,7 +19,7 @@ class HomePage extends StatelessWidget {
     ];
 
     return Scaffold(
-      backgroundColor: Colors.blue[100],
+      
       appBar: AppBar(
         centerTitle: true,
         title: const Text(

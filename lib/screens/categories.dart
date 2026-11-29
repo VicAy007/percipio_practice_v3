@@ -7,7 +7,7 @@ class CategoriesPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.blue[100],
+      
       appBar: AppBar(
         centerTitle: true,
         title: const Text(
