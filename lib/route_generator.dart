@@ -50,7 +50,12 @@ class RouteGenerator {
             backgroundColor: Colors.red,
             title: const Text('Error'),
           ),
-          body: const Center(child: Text('Oops! Page not found')),
+          body: const Center(child: Column(
+            children: [
+              Text('Oops! Page not found'),
+              Text('😵'),
+            ],
+          )),
         );
       },
     );
